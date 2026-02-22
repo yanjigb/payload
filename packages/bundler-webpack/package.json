@@ -48,7 +48,7 @@
     "webpack-cli": "^4.10.0",
     "webpack-dev-middleware": "6.1.2",
     "webpack-hot-middleware": "^2.25.3",
-    "ajv": "8.14.0"
+    "ajv": "8.18.0"
   },
   "devDependencies": {
     "@payloadcms/eslint-config": "workspace:*",
@@ -63,20 +63,20 @@
     "payload": "workspace:*"
   },
   "resolutions": {
-    "ajv": "8.14.0",
+    "ajv": "8.18.0",
     "webpack-dev-middleware/**/ajv": "8.14.0",
     "css-minimizer-webpack-plugin/**/ajv": "8.14.0"
   },
   "peerDependencies": {
     "payload": "^2.0.0",
-    "ajv": "8.14.0"
+    "ajv": "8.18.0"
   },
   "overrides": {
-    "ajv": "8.14.0",
+    "ajv": "8.18.0",
     "webpack-dev-middleware": {
-      "ajv": "8.14.0",
+      "ajv": "8.18.0",
       "schema-utils": {
-        "ajv": "8.14.0"
+        "ajv": "8.18.0"
       }
     },
     "css-minimizer-webpack-plugin": {
@@ -87,11 +87,11 @@
   },
   "pnpm": {
     "overrides": {
-      "ajv": "8.14.0",
+      "ajv": "8.18.0",
       "webpack-dev-middleware": {
-        "ajv": "8.14.0",
+        "ajv": "8.18.0",
         "schema-utils": {
-          "ajv": "8.14.0"
+          "ajv": "8.18.0"
         }
       },
       "css-minimizer-webpack-plugin": {
