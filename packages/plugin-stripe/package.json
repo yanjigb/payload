@@ -38,7 +38,7 @@
   "dependencies": {
     "lodash.get": "^4.4.2",
     "stripe": "^10.2.0",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/lodash.get": "^4.4.7",
